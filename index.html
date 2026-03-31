@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MyShop</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🛍 MyShop</h1>
+
+    <div class="top-bar">
+
+        <!-- NAV -->
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+        </div>
+
+        <!-- SEARCH -->
+        <input type="text" id="search" placeholder="Search furniture..." onkeyup="searchProducts()">
+
+        <!-- RIGHT -->
+        <div class="right">
+            <select onchange="sortProducts(this.value)">
+                <option value="">Sort</option>
+                <option value="low">Price Low → High</option>
+                <option value="high">Price High → Low</option>
+            </select>
+
+            <a href="cart.html" class="cart">
+                🛒 Cart (<span id="cart-count">0</span>)
+            </a>
+        </div>
+
+    </div>
+</header>
+
+<!-- PRODUCTS ONLY -->
+<div id="products" class="container"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f3f3f3;
+}
+
+/* HEADER */
+header {
+    background: #131921;
+    color: white;
+    padding: 15px;
+}
+
+header h1 {
+    margin: 0;
+    color: #ff9900;
+}
+
+/* NAVBAR */
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+/* NAV LINKS */
+.nav-links {
+    display: flex;
+    gap: 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+}
+
+.nav-links a:hover {
+    color: #ff9900;
+}
+
+/* SEARCH CENTER */
+#search {
+    flex: 1;
+    max-width: 400px;
+    margin: auto;
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* RIGHT SIDE */
+.right {
+    display: flex;
+    gap: 10px;
+}
+
+/* CART */
+.cart {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* GRID */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.price {
+    color: #b12704;
+    font-weight: bold;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 10px;
+    border: none;
+    background: #ffd814;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #f7ca00;
+}
+
+/* PRODUCT PAGE */
+.product-page {
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+    background: white;
+    margin: 20px;
+}
+
+.product-page img {
+    width: 300px;
+}
+
+/* CART */
+.cart-item {
+    background: white;
+    padding: 10px;
+    margin: 10px;
+}
+
+/* BACK */
+.back {
+    display: block;
+    margin: 20px;
+}
+
+/* PAGINATION */
+#pagination button {
+    margin: 5px;
+    padding: 8px 12px;
+    border: none;
+    background: #131921;
+    color: white;
+    cursor: pointer;
+}
+
+#pagination button:hover {
+    background: #ff9900;
+}
